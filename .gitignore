@@ -1,0 +1,23 @@
+# Python Virtual Environment and Caches
+backend/venv/
+backend/__pycache__/
+backend/*/__pycache__/
+*.pyc
+
+# Data & Datasets
+backend/data/BatteryAgingARC-FY08Q4.zip
+backend/data/nasa_battery/
+backend/data/preprocessed_battery_data.csv
+
+# Databases
+backend/database/abhonet.db
+
+# Frontend dependencies and builds
+frontend/node_modules/
+frontend/dist/
+
+# Editor and System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
